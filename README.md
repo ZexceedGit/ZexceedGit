@@ -3,8 +3,9 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=17&pause=999999&color=C084FC&center=true&vCenter=true&width=750&lines=%E3%80%8C+A+mediocre+existence+among+minds+far+greater+than+mine.+%E3%80%8D" alt="A mediocre existence among minds far greater than mine."/>
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=17&pause=999999&color=C084FC&center=true&vCenter=true&width=750&lines=%E3%80%8C+I+know+what+I'm+doing.+I+just+don't+know+why.+%E3%80%8D" alt="I know what I'm doing. I just don't know why."/>
 </p>
+
 
 
 
