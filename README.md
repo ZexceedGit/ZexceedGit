@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <i>"Somewhere between curiosity and creativity, great things are built."</i>
+  <i>「 A mediocre existence among minds far greater than mine. 」</i>
 </p>
 
 I'm a **2nd-year Computer Science student at Laguna State Polytechnic University (LSPU)** 🇵🇭 and a **student developer** interested in building practical, real-world systems for almost anything. I simply love solving problems, exploring ideas, and designing things.
