@@ -1,6 +1,6 @@
-<p align="center">
+<!-- <p align="center">
 <img width="100%" height="304" alt="083c9a7d9d16ae66cc47b875cb9e57e4" src="https://github.com/user-attachments/assets/592f290c-60fe-43ad-81d6-672b7938bac5" />
-</p>
+</p> -->
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=17&pause=999999&color=C084FC&center=true&vCenter=true&width=750&lines=%E3%80%8C+I+know+what+I'm+doing.+I+just+don't+know+why.+%E3%80%8D" alt="I know what I'm doing. I just don't know why."/>
