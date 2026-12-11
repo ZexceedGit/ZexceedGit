@@ -6,9 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1500&color=36BCF7&center=true&vCenter=true&width=600&lines=Exploring+Ideas.+Building+Solutions.;Turning+Coffee+Into+Code+%E2%98%95;Designing+Experiences%2C+Solving+Problems.;Always+Learning.+Always+Creating." alt="Typing SVG"/>
 </p>
 
-<p align="center">
-  <i>「 A mediocre existence among minds far greater than mine. 」</i>
-</p>
 
 I'm a **2nd-year Computer Science student at Laguna State Polytechnic University (LSPU)** 🇵🇭 and a **student developer** interested in building practical, real-world systems for almost anything. I simply love solving problems, exploring ideas, and designing things.
 
