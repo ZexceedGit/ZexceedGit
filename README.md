@@ -1,6 +1,6 @@
 
 <p align="center">
-<img width="100%" height="414" alt="download (9)" src="https://github.com/user-attachments/assets/0f1c524b-a5dc-422b-bf9f-de1f4caa39c1" />
+<img width="100%" height="245" alt="download (8)" src="https://github.com/user-attachments/assets/8e5853d4-8d65-4a3f-ba3b-98e6f940273c" />
 </p>
 
 I'm a **2nd-year Computer Science student at Laguna State Polytechnic University (LSPU)** 🇵🇭 and a **student developer** interested in building practical, real-world systems for almost anything. I simply love solving problems, exploring ideas, and designing things.
