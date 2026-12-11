@@ -1,6 +1,13 @@
-
 <p align="center">
 <img width="100%" height="304" alt="083c9a7d9d16ae66cc47b875cb9e57e4" src="https://github.com/user-attachments/assets/592f290c-60fe-43ad-81d6-672b7938bac5" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1500&color=36BCF7&center=true&vCenter=true&width=600&lines=Exploring+Ideas.+Building+Solutions.;Turning+Coffee+Into+Code+%E2%98%95;Designing+Experiences%2C+Solving+Problems.;Always+Learning.+Always+Creating." alt="Typing SVG"/>
+</p>
+
+<p align="center">
+  <i>"Somewhere between curiosity and creativity, great things are built."</i>
 </p>
 
 I'm a **2nd-year Computer Science student at Laguna State Polytechnic University (LSPU)** 🇵🇭 and a **student developer** interested in building practical, real-world systems for almost anything. I simply love solving problems, exploring ideas, and designing things.
