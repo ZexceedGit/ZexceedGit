@@ -87,7 +87,7 @@ A full-featured **Student Portal System** developed as my **Grade 12 Best Resear
 ## 🏅 Achievements & Recognition
 
 - 🏆 **Best Research Project – Colegio de Los Baños (CDLB)**
-  - Developed a full-featured Student Portal System that was recognized and awarded Best Research Project.
+  - Developed a full-featured Student Portal System that was recognized and awarded Best Research Project in the entire school.
 - 🥉 **2nd Runner-Up – Code Wars, Laguna State Polytechnic University (LSPU)**
   - Competed in Code Wars and secured 2nd Runner-Up, showcasing programming and problem-solving skills.
 
