@@ -3,7 +3,7 @@
 </p> -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=17&pause=999999&color=C084FC&center=true&vCenter=true&width=750&lines=%E3%80%8C+I+know+what+I'm+doing.+I+just+don't+know+why.+%E3%80%8D" alt="I know what I'm doing. I just don't know why."/>
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=17&pause=999999&color=C084FC&center=true&vCenter=true&width=750&lines=%E3%80%8C+I+know+what+I'm+doing.+I+just+don't+know+why.+%E3%80%8D" />
 </p>
 
 
