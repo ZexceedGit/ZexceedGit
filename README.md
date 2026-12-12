@@ -3,7 +3,19 @@
 </p> -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=17&pause=999999&color=C084FC&center=true&vCenter=true&width=750&lines=%E3%80%8C+I+know+what+I'm+doing.+I+just+don't+know+why.+%E3%80%8D" />
+  <svg width="750" height="40" viewBox="0 0 750 40" xmlns="http://www.w3.org/2000/svg">
+    <text x="375" y="25"
+          text-anchor="middle"
+          font-family="Georgia"
+          font-size="17"
+          fill="#C084FC">
+      <animate attributeName="opacity"
+               values="1;0.5;1"
+               dur="2s"
+               repeatCount="indefinite"/>
+      「 I know what I'm doing. I just don't know why. 」
+    </text>
+  </svg>
 </p>
 
 
