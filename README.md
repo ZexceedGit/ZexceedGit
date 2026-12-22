@@ -5,7 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=500&size=17&pause=999999&color=C084FC&center=true&vCenter=true&width=750&lines=%E3%80%8C+I+know+what+I'm+doing.+I+just+don't+know+why.+%E3%80%8D" alt="I know what I'm doing. I just don't know why."/>
 
 
-I'm a **2nd-year Computer Science student at Laguna State Polytechnic University (LSPU)** 🇵🇭 and a **student developer** interested in building practical, real-world systems for almost anything. I simply love solving problems, exploring ideas, and designing things.
+I'm a **2nd-year Computer Science student at Laguna State Polytechnic University (LSPU)** 🇵🇭 and a **student developer** who enjoys building things, breaking them (sometimes unintentionally), and figuring out how to make them work again. I like turning random ideas into actual projects, learning along the way, and occasionally making things more complicated than they need to be. 💻
 
 ---
 
