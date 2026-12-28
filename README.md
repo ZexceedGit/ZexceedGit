@@ -55,9 +55,7 @@ I'm a **2nd-year Computer Science student at Laguna State Polytechnic University
 
 ---
 
-## ⭐ Special Project
-
-### 🏆 Grade 12 Best Research Project – CDLB Student Portal
+## 🏆 Grade 12 Best Research Project – CDLB Student Portal
 
 A full-featured **Student Portal System** developed as my **Grade 12 Best Research Project** at Colegio de Los Baños, which **won Best Research**.
 
@@ -77,6 +75,7 @@ A full-featured **Student Portal System** developed as my **Grade 12 Best Resear
 - Build deployable systems that can be used in real life
 - Solve unsolved problems
 - Learn more about algorithms
+- Explore and try everything I'm interested in
 
 ---
 
