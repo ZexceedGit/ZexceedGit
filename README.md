@@ -34,7 +34,7 @@
   <img src="./assets/heading-01.svg" width="100%" alt="01 / Section One">
 </p>
 
-Placeholder Title with **X+ years** in the industry, building **Skill A** and **Skill B** projects shaped by placeholder practices and proven by placeholder methods. On the other side I ship with Tool One, Tool Two and Tool Three. As a placeholder role I take products end to end: step, step, step and delivery.
+I'm a 2nd-year Computer Science student at Laguna State Polytechnic University (LSPU) 🇵🇭 and a student developer who enjoys building things, breaking them (sometimes unintentionally), and figuring out how to make them work again. I like turning random ideas into actual projects, learning along the way, and occasionally making things more complicated than they need to be. 💻
 
 <p align="left">
   <img src="./assets/tags.svg" width="490" alt="Tags">
