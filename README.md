@@ -100,8 +100,8 @@ I'm a 2nd-year Computer Science student at Laguna State Polytechnic University (
 </p>
 
 <p align="center">
-  <a href="mailto:you@example.com"><img src="./assets/btn-email.svg" width="176" alt="Email"></a>
-  <a href="https://linkedin.com/in/your-handle"><img src="./assets/btn-linkedin.svg" width="176" alt="LinkedIn"></a>
+  <a href="mailto:cedrickeusebio4@gmail.com"><img src="./assets/btn-email.svg" width="176" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/cedrick-eusebio-49712a376/"><img src="./assets/btn-linkedin.svg" width="176" alt="LinkedIn"></a>
   <a href="https://github.com/ZexceedGit"><img src="./assets/btn-links.svg" width="176" alt="Links"></a>
 </p>
 
