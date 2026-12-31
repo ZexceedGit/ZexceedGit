@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <img src="./assets/hero-art.svg" width="47%" alt="Zed asleep at his desk with Loki">
-  <img src="./assets/hero-card.svg" width="52%" alt="Zed, curious person">
+  <img src="./assets/hero-art.svg" width="50%" alt="Zed asleep at his desk with Loki">
+  <img src="./assets/hero-card.svg" width="50%" alt="Zed, curious person">
 </p>
 
 <p align="center">
