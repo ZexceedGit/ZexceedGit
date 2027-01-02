@@ -3,7 +3,7 @@ name: Update contribution graph
 on:
   schedule:
     - cron: "17 */6 * * *"
-  workflow_dispatch:        
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -19,7 +19,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_LOGIN: ${{ github.repository_owner }}
-          SVG_PATH: assets/activity.svg   
+          SVG_PATH: assets/activity.svg
 
       - name: Commit if changed
         run: |
