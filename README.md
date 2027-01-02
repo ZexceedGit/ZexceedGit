@@ -109,19 +109,13 @@ I'm a 2nd-year Computer Science student at Laguna State Polytechnic University (
   <img src="./assets/footer.svg" width="100%" alt="End of the tour">
 </p>
 
-<table align="center">
-  <tr>
-    <td align="center" valign="top">
-      <details name="loki">
-        <summary><picture><img src="./assets/btn-pet.svg" width="102" alt="Pet"></picture></summary>
-        <picture><img src="./assets/loki-pet.svg" width="240" alt="Loki purrs"></picture>
-      </details>
-    </td>
-    <td align="center" valign="top">
-      <details name="loki">
-        <summary><picture><img src="./assets/btn-treat.svg" width="122" alt="Treat"></picture></summary>
-        <picture><img src="./assets/loki-treat.svg" width="240" alt="Loki eats a treat"></picture>
-      </details>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <details name="loki">
+    <summary><picture><img src="./assets/btn-pet.svg" width="102" alt="Pet"></picture></summary>
+    <picture><img src="./assets/loki-pet.svg" width="240" alt="Loki purrs"></picture>
+  </details>
+  <details name="loki">
+    <summary><picture><img src="./assets/btn-treat.svg" width="122" alt="Treat"></picture></summary>
+    <picture><img src="./assets/loki-treat.svg" width="240" alt="Loki eats a treat"></picture>
+  </details>
+</div>
