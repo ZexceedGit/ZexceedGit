@@ -109,7 +109,15 @@ I'm a 2nd-year Computer Science student at Laguna State Polytechnic University (
   <img src="./assets/footer.svg" width="100%" alt="End of the tour">
 </p>
 
-<p align="center">
-  <a href="#"><img src="./assets/btn-pet.svg" width="102" alt="Pet"></a>
-  <a href="#"><img src="./assets/btn-treat.svg" width="122" alt="Treat"></a>
-</p>
+<div align="center">
+  <details>
+    <summary><picture><img src="./assets/btn-pet.svg" width="102" alt="Pet"></picture></summary>
+    <br>
+    <picture><img src="./assets/loki-pet.svg" width="300" alt="Loki purrs"></picture>
+  </details>
+  <details>
+    <summary><picture><img src="./assets/btn-treat.svg" width="122" alt="Treat"></picture></summary>
+    <br>
+    <picture><img src="./assets/loki-treat.svg" width="300" alt="Loki eats a treat"></picture>
+  </details>
+</div>
