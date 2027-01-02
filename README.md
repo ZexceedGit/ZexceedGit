@@ -84,7 +84,7 @@ I'm a 2nd-year Computer Science student at Laguna State Polytechnic University (
 </p>
 
 <p align="center">
-  <img src="./assets/activity.svg" width="100%" alt="Contribution snapshot">
+  <a href="https://github.com/ZexceedGit/ZexceedGit/actions/workflows/update-contributions.yml"><img src="./assets/activity.svg" width="100%" alt="Contribution snapshot"></a>
 </p>
 
 <p align="center">
